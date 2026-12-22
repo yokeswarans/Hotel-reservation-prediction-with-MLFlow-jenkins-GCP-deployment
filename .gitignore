@@ -1,0 +1,4 @@
+venv/
+mlruns/
+logs/
+Hotel_reservation_prediction_with_MLFlow_jenkins_GCP_deployment.egg-info/
