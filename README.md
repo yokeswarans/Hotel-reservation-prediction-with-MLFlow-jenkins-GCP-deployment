@@ -13,8 +13,6 @@ from raw data in the cloud to a live web app, fully automated with CI/CD.**
 [![Jenkins](https://img.shields.io/badge/CI%2FCD-Jenkins-D24939?logo=jenkins&logoColor=white)](https://www.jenkins.io/)
 [![Google Cloud](https://img.shields.io/badge/Deployed%20on-Cloud%20Run-4285F4?logo=googlecloud&logoColor=white)](https://cloud.google.com/run)
 
-### 🔗 [**Try the live app →**](https://ml-project-ywnlzudsyq-uc.a.run.app)
-
 <img src="docs/images/app-screenshot.png" alt="Screenshot of the Hotel Reservation Prediction web app showing a 'Likely to cancel' result" width="900">
 
 </div>
@@ -79,7 +77,7 @@ flowchart LR
         J --> K[Deploy to<br/>Cloud Run]
     end
 
-    K --> L((🌍 Live app))
+    K --> L((🌍 Web app on<br/>Cloud Run))
 ```
 
 **In plain words:**
