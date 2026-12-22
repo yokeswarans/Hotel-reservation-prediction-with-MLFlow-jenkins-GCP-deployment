@@ -1,0 +1,16 @@
+# Keep the Docker build context small and free of local-only files
+venv/
+.git/
+logs/
+mlruns/
+mlflow.db
+__pycache__/
+*.pyc
+*.egg-info/
+custom_jenkins/
+notebook/
+.ipynb_checkpoints/
+
+# Never copy credentials into the image
+*.json
+.env
