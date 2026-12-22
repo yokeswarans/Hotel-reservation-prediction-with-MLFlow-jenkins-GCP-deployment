@@ -1,0 +1,12 @@
+pandas
+numpy
+google-cloud-storage
+scikit-learn
+pyyaml
+ipykernel
+matplotlib
+seaborn
+lightgbm
+mlflow
+
+
