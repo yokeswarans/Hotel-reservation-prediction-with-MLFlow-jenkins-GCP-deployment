@@ -20,11 +20,13 @@ COPY . .
 # Install the package in editable mode
 RUN pip install --no-cache-dir -e .
 
-# Train the model before running the application
-RUN python pipeline/training_pipeline.py
+# Train the model before running the application.
+# The GCP key is mounted as a build secret only for this step, so it is never stored in the image.
+RUN --mount=type=secret,id=gcp_key,target=/tmp/gcp_key.json \
+    GOOGLE_APPLICATION_CREDENTIALS=/tmp/gcp_key.json python pipeline/training_pipeline.py
 
-# Expose the port that Flask will run on
-EXPOSE 5000
+# Expose the port that Flask runs on (application.py uses 8080)
+EXPOSE 8080
 
 # Command to run the app
 CMD ["python", "application.py"]
